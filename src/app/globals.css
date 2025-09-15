@@ -1,0 +1,79 @@
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+
+/* Tailwind CSS v4 style globals (converted from v3 compiled output)
+  - Removed the huge precompiled utility dump (v4 generates on-demand)
+  - Use canonical Tailwind utility class names in markup instead of custom:
+     z-index-10        -> z-10
+     z-index-20        -> z-20
+     font-weight-700   -> font-bold
+     font-weight-800   -> font-extrabold
+     font-weight-600   -> font-semibold
+     placeholder:font-weight-400 -> placeholder:font-normal
+     transition-duration-300 -> duration-300
+     grid-template-columns-2 -> grid-cols-2
+     grid-template-columns-3 -> grid-cols-3
+  Update your JSX/HTML accordingly, then you can delete the old custom class names.
+*/
+
+@import "tailwindcss";
+
+/* Optional design tokens (use or adjust) */
+@theme {
+  --font-poppins: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-950: #000929;
+  --color-surface: #F7F7FD;
+  --color-success: #0D903A;
+  --color-accent: #FF852D;
+}
+
+/* Global element styles */
+body {
+  font-family: var(--font-poppins);
+  color: var(--color-brand-950);
+  background-color: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* If you cannot immediately refactor markup, temporarily keep legacy custom utilities below.
+  Remove after replacing usages with standard Tailwind classes. */
+@layer utilities {
+  .z-index-10 {
+    z-index: 10;
+  }
+
+  .z-index-20 {
+    z-index: 20;
+  }
+
+  .font-weight-700 {
+    font-weight: 700;
+  }
+
+  .font-weight-800 {
+    font-weight: 800;
+  }
+
+  .font-weight-600 {
+    font-weight: 600;
+  }
+
+  .placeholder\:font-weight-400::placeholder {
+    font-weight: 400;
+  }
+
+  .transition-duration-300 {
+    transition-duration: 300ms;
+  }
+
+  .grid-template-columns-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-template-columns-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
